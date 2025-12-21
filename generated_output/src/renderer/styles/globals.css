@@ -1,0 +1,18 @@
+I've created the `src/renderer/styles/globals.css` file at `/Users/martinsvanda/Code/SpinThatShit/generated_output/src/renderer/styles/globals.css`. 
+
+The Python code generates a comprehensive global CSS file that includes:
+
+1. **Tailwind Directives** - Base, components, and utilities layers
+2. **CSS Custom Properties** - For theming (colors for primary, secondary, accent, etc.)
+3. **Base Layer** - HTML/body defaults, Electron drag regions, font smoothing
+4. **Component Layer** - Reusable components:
+   - Button variants (primary, secondary, ghost, danger)
+   - Card components (header, body, footer)
+   - Input and label styles
+   - Badge variants
+   - Tooltips
+5. **Utility Layer** - Glass morphism, gradients, hover effects, skeleton loading
+6. **Custom Animations** - Fade, slide, scale, bounce effects with classes
+7. **Custom Scrollbar** - Styled for both WebKit and Firefox
+8. **Text Selection Styling** - Blue selection highlight
+9. **Accessibility** - Focus visible styles and reduced motion support

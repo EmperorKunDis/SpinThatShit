@@ -1,5 +1,5 @@
-# HiveBeast/agents/coder.py
 import asyncio
+from typing import List
 from .base import BaseAgent
 from ..core.synapse import Signal, SignalType
 from ..core.blackboard import Blackboard
